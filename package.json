@@ -1,0 +1,19 @@
+{
+  "name": "arcangeprint-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ArcAngePrint — application d'impression numérique (client, suivi, chat, espace pro).",
+  "author": "Christ A. MBOUNGOU",
+  "license": "ISC",
+  "scripts": {
+    "postinstall": "npm --prefix ArcAngePrint install",
+    "install:app": "npm --prefix ArcAngePrint install",
+    "dev": "npm --prefix ArcAngePrint run dev",
+    "server": "npm --prefix ArcAngePrint run server",
+    "build": "npm --prefix ArcAngePrint run build",
+    "preview": "npm --prefix ArcAngePrint run preview",
+    "start": "npm --prefix ArcAngePrint start",
+    "lint": "npm --prefix ArcAngePrint run lint",
+    "verify": "npm --prefix ArcAngePrint run lint && npm --prefix ArcAngePrint run build"
+  }
+}
